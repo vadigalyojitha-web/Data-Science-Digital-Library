@@ -1,6 +1,6 @@
 # Data Science Digital Library
 
-The live website is available here: [Open V.S. Yojitha's Data Science Digital Library](https://vadigalyojitha-web.github.io/Data-Science-Digital-Library/).
+The live website is available here: [Open V.S. Yojitha's Data Science and Cloud Computing Hubs](https://vadigalyojitha-web.github.io/Data-Science-Digital-Library/).
 
 A student-focused library for Data Science course modules, learning tools, resources, assignments, lab experiments, and student profiles.
 
